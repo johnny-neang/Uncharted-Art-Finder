@@ -36,7 +36,7 @@
       "title": "Time of Remembrance Volunteer OrientationThursday, January 13, 2027Learn More",
       "date_raw": "January 13, 2027",
       "date_iso": "2027-01-13",
-      "snippet": "Time of Remembrance Volunteer Orientation Thursday, January 13, 2027 Learn More 20th California Hall of Fame Livestream December 2026 Learn More Docent on Duty in “Uprooted” Ongoing Learn More Black History Self-Guided Tour ONGOING Learn More",
+      "snippet": "Time of Remembrance Volunteer Orientation Thursday, January 13, 2027 Learn More 20th California Hall of Fame Livestream December 10, 2026 at 7 pm Learn More Docent on Duty in “Uprooted” Ongoing Learn More Black History Self-Guided Tour ONGOING Learn More",
       "url": "https://californiamuseum.org/visit/events-public-programs/time-of-remembrance-volunteer-open-house/",
       "source": "California Museum"
     },
@@ -50,9 +50,9 @@
     },
     {
       "title": "20th California Hall of Fame Livestream",
-      "date_raw": "December 20",
-      "date_iso": "2026-12-20",
-      "snippet": "20th California Hall of Fame Livestream December 2026 Learn More",
+      "date_raw": "December 10, 2026",
+      "date_iso": "2026-12-10",
+      "snippet": "20th California Hall of Fame Livestream December 10, 2026 at 7 pm Learn More",
       "url": "https://www.californiamuseum.org/events",
       "source": "California Museum"
     },
@@ -129,5 +129,5 @@
       "source": "JAYJAY Gallery — exhibitions"
     }
   ],
-  "last_run": "2026-12-09"
+  "last_run": "2026-12-11"
 }
