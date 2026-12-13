@@ -27,7 +27,7 @@
     {
       "title": "The Nutcracker",
       "date_raw": "Dec 12 - Dec 24, 2026",
-      "date_iso": "2026-12-12",
+      "date_iso": "2027-12-12",
       "snippet": "The Nutcracker Presented by Sacramento Ballet at SAFE Credit Union Performing Arts Center Dec 12 - Dec 24, 2026",
       "url": "https://sacramento365.com/event/sacramento-ballet-presents-nutcracker-2/",
       "source": "Sacramento365 — Arts events"
@@ -91,7 +91,7 @@
     {
       "title": "Second Saturday Reception: Saturday, Dec 12, 5-8pm",
       "date_raw": "Dec 12",
-      "date_iso": "2026-12-12",
+      "date_iso": "2027-12-12",
       "snippet": "Second Saturday Reception: Saturday, Dec 12, 5-8pm",
       "url": "https://axisgallery.org/exhibitions/",
       "source": "Axis Gallery — exhibitions"
@@ -105,5 +105,5 @@
       "source": "Axis Gallery — exhibitions"
     }
   ],
-  "last_run": "2026-12-12"
+  "last_run": "2026-12-13"
 }
