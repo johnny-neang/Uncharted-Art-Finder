@@ -1,19 +1,27 @@
 {
   "events": [
     {
-      "title": "SUBMIT AN EVENT",
-      "date_raw": "Dec 12 - Dec 24, 2026",
-      "date_iso": "2027-12-12",
-      "snippet": "SUBMIT AN EVENT CREATIVE ARTIST RESOURCE BLOG VISIT SACRAMENTO PODCAST NEWSLETTERS ADVERTISE Trending Events The Nutcracker Presented by Sacramento Ballet at SAFE Credit Union Performing Arts Center Dec 12 - Dec 24, 2026 View this profile on Instagram Sacramento365 (@ sacramento3",
-      "url": "https://www.sacramento365.com/login/",
+      "title": "Christmas with CeCe Winans",
+      "date_raw": "Dec 18, 2026",
+      "date_iso": "2026-12-18",
+      "snippet": "Christmas with CeCe Winans Presented by TPR Live at Memorial Auditorium Dec 18, 2026",
+      "url": "https://sacramento365.com/event/christmas-with-cece-winans/",
       "source": "Sacramento365 — Arts events"
     },
     {
-      "title": "Trending Events",
-      "date_raw": "Dec 12 - Dec 24, 2026",
-      "date_iso": "2027-12-12",
-      "snippet": "Trending Events The Nutcracker Presented by Sacramento Ballet at SAFE Credit Union Performing Arts Center Dec 12 - Dec 24, 2026",
-      "url": "https://sacramento365.com/event/sacramento-ballet-presents-nutcracker-2/",
+      "title": "Holidays on K",
+      "date_raw": "Nov 28 - Dec 20, 2026",
+      "date_iso": "2027-11-28",
+      "snippet": "Holidays on K Presented by Downtown Sacramento Partnership at Old Sacramento Waterfront Nov 28 - Dec 20, 2026",
+      "url": "https://sacramento365.com/event/holidays-on-k/",
+      "source": "Sacramento365 — Arts events"
+    },
+    {
+      "title": "Wild Nights and Holiday Lights",
+      "date_raw": "Dec 04 - Dec 22, 2026",
+      "date_iso": "2027-12-04",
+      "snippet": "Wild Nights and Holiday Lights Presented by Folsom Parks and Recreation at Folsom City Zoo Sanctuary Dec 04 - Dec 22, 2026",
+      "url": "https://sacramento365.com/event/wild-nights-and-holiday-lights/",
       "source": "Sacramento365 — Arts events"
     },
     {
@@ -22,6 +30,54 @@
       "date_iso": "2027-12-12",
       "snippet": "The Nutcracker Presented by Sacramento Ballet at SAFE Credit Union Performing Arts Center Dec 12 - Dec 24, 2026",
       "url": "https://sacramento365.com/event/sacramento-ballet-presents-nutcracker-2/",
+      "source": "Sacramento365 — Arts events"
+    },
+    {
+      "title": "Theatre of Lights",
+      "date_raw": "Nov 27 - Dec 24, 2026",
+      "date_iso": "2027-11-27",
+      "snippet": "Theatre of Lights Presented by Downtown Sacramento Partnership at Old Sacramento Waterfront Nov 27 - Dec 24, 2026",
+      "url": "https://sacramento365.com/event/old-sacramento-waterfronts-theatre-of-lights/",
+      "source": "Sacramento365 — Arts events"
+    },
+    {
+      "title": "Magical Christmas Train",
+      "date_raw": "Nov 27 - Dec 24, 2026",
+      "date_iso": "2027-11-27",
+      "snippet": "Magical Christmas Train Presented by River Fox Train at River Fox Train Nov 27 - Dec 24, 2026",
+      "url": "https://sacramento365.com/event/magical-christmas-train-4/",
+      "source": "Sacramento365 — Arts events"
+    },
+    {
+      "title": "WWE/AAA Presents: AAA LIVE TOUR",
+      "date_raw": "Dec 26, 2026",
+      "date_iso": "2026-12-26",
+      "snippet": "WWE/AAA Presents: AAA LIVE TOUR Presented by WWE at Memorial Auditorium Dec 26, 2026",
+      "url": "https://sacramento365.com/event/wwe-aaa-presents-aaa-live-tour/",
+      "source": "Sacramento365 — Arts events"
+    },
+    {
+      "title": "A Christmas Carol",
+      "date_raw": "Dec 04 - Dec 27, 2026",
+      "date_iso": "2027-12-04",
+      "snippet": "A Christmas Carol Presented by B Street Theatre at The Sofia Tsakopoulos Center for the Arts Dec 04 - Dec 27, 2026",
+      "url": "https://sacramento365.com/event/a-christmas-carol-3/",
+      "source": "Sacramento365 — Arts events"
+    },
+    {
+      "title": "Tinsel Tease New Year's Eve - A Burlesque Spectacular!",
+      "date_raw": "Dec 31, 2026",
+      "date_iso": "2026-12-31",
+      "snippet": "Tinsel Tease New Year's Eve - A Burlesque Spectacular! Presented by Tinsel Tease Presents! at Jean Runyon Little Theater Dec 31, 2026",
+      "url": "https://sacramento365.com/event/tinsel-tease-new-years-eve-a-burlesque-spectacular/",
+      "source": "Sacramento365 — Arts events"
+    },
+    {
+      "title": "The Outsiders",
+      "date_raw": "Dec 29, 2026",
+      "date_iso": "2026-12-29",
+      "snippet": "The Outsiders Presented by Broadway Sacramento at SAFE Credit Union Performing Arts Center Dec 29, 2026 - Jan 10, 2027",
+      "url": "https://sacramento365.com/event/the-outsiders-touring/",
       "source": "Sacramento365 — Arts events"
     },
     {
@@ -49,6 +105,54 @@
       "source": "California Museum"
     },
     {
+      "title": "On View in the Gallery",
+      "date_raw": "November 24",
+      "date_iso": "2027-11-24",
+      "snippet": "On View in the Gallery 30x30 // Adorned Intentions // Handheld for the Holidays // Ed Chaney November 24th to December 19th, 2026 Reception: November 28th from 5 to 7pm",
+      "url": "https://bluelinearts.org/exhibitions/",
+      "source": "Blue Line Arts — exhibitions"
+    },
+    {
+      "title": "By Hand",
+      "date_raw": "January 10",
+      "date_iso": "2027-01-10",
+      "snippet": "By Hand January 10th - February 21st, 2026 Lottery for the Arts - Fundraiser for Art Education February 28th - March 14th, 2026 Preview Night Reception: February 28th, 2026 Event Date: March 14th, 2026 Off Center // On the Rise // Robert Gideon // SCG Art Local March 21st - May 2",
+      "url": "https://www.bluelinearts.org/the-lottery-for-the-arts",
+      "source": "Blue Line Arts — exhibitions"
+    },
+    {
+      "title": "On View at Axis",
+      "date_raw": "December 4",
+      "date_iso": "2027-12-04",
+      "snippet": "On View at Axis Anthology: Axis Group Show & Holiday Party December 4th – December 20th, 2026 Second Saturday Reception: Saturday, Dec 12, 5-8pm Join us at Axis Gallery for Second Saturday, a monthly celebration of the newest gallery exhibition. Guests can enjoy light refreshment",
+      "url": "https://axisgallery.org/home-3/exhibitions/anthology/",
+      "source": "Axis Gallery — exhibitions"
+    },
+    {
+      "title": "December 4th – December 20th, 2026 Second Saturday Reception: Saturday, Dec 12,",
+      "date_raw": "December 4",
+      "date_iso": "2027-12-04",
+      "snippet": "December 4th – December 20th, 2026 Second Saturday Reception: Saturday, Dec 12, 5-8pm",
+      "url": "https://axisgallery.org/exhibitions/",
+      "source": "Axis Gallery — exhibitions"
+    },
+    {
+      "title": "Second Saturday Reception: Saturday, Dec 12, 5-8pm",
+      "date_raw": "Dec 12",
+      "date_iso": "2027-12-12",
+      "snippet": "Second Saturday Reception: Saturday, Dec 12, 5-8pm",
+      "url": "https://axisgallery.org/exhibitions/",
+      "source": "Axis Gallery — exhibitions"
+    },
+    {
+      "title": "In the East Room",
+      "date_raw": "December 4",
+      "date_iso": "2027-12-04",
+      "snippet": "In the East Room Anthology: Axis Group Show & Holiday Party December 4th – December 20th, 2026 Second Saturday Reception: Saturday, Dec 12, 5-8pm Join us at Axis Gallery for Second Saturday, a monthly celebration of the newest gallery exhibition. Guests can enjoy light refreshmen",
+      "url": "https://axisgallery.org/home-3/exhibitions/anthology/",
+      "source": "Axis Gallery — exhibitions"
+    },
+    {
       "title": "About Us",
       "date_raw": "June 19, 2017",
       "date_iso": "2017-06-19",
@@ -73,5 +177,5 @@
       "source": "JAYJAY Gallery — exhibitions"
     }
   ],
-  "last_run": "2026-12-16"
+  "last_run": "2026-12-17"
 }
