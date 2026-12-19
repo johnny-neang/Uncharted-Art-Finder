@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "title": "Christmas with CeCe Winans",
-      "date_raw": "Dec 18, 2026",
-      "date_iso": "2026-12-18",
-      "snippet": "Christmas with CeCe Winans Presented by TPR Live at Memorial Auditorium Dec 18, 2026",
-      "url": "https://sacramento365.com/event/christmas-with-cece-winans/",
-      "source": "Sacramento365 — Arts events"
-    },
-    {
       "title": "Holidays on K",
       "date_raw": "Nov 28 - Dec 20, 2026",
       "date_iso": "2027-11-28",
@@ -177,5 +169,5 @@
       "source": "JAYJAY Gallery — exhibitions"
     }
   ],
-  "last_run": "2026-12-18"
+  "last_run": "2026-12-19"
 }
