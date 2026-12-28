@@ -2,26 +2,18 @@
   "events": [
     {
       "title": "SUBMIT AN EVENT",
-      "date_raw": "Dec 04 - Dec 27, 2026",
-      "date_iso": "2027-12-04",
-      "snippet": "SUBMIT AN EVENT CREATIVE ARTIST RESOURCE BLOG VISIT SACRAMENTO PODCAST NEWSLETTERS ADVERTISE Trending Events A Christmas Carol Presented by B Street Theatre at The Sofia Tsakopoulos Center for the Arts Dec 04 - Dec 27, 2026 Tinsel Tease New Year's Eve Presented by Tinsel Tease Pr",
+      "date_raw": "Dec 31, 2026",
+      "date_iso": "2026-12-31",
+      "snippet": "SUBMIT AN EVENT CREATIVE ARTIST RESOURCE BLOG VISIT SACRAMENTO PODCAST NEWSLETTERS ADVERTISE Trending Events Tinsel Tease New Year's Eve Presented by Tinsel Tease Presents! at Jean Runyon Little Theater Dec 31, 2026 THE OUTSIDERS Presented by Broadway Sacramento at SAFE Credit Un",
       "url": "https://www.sacramento365.com/login/",
       "source": "Sacramento365 — Arts events"
     },
     {
       "title": "Trending Events",
-      "date_raw": "Dec 04 - Dec 27, 2026",
-      "date_iso": "2027-12-04",
-      "snippet": "Trending Events A Christmas Carol Presented by B Street Theatre at The Sofia Tsakopoulos Center for the Arts Dec 04 - Dec 27, 2026 Tinsel Tease New Year's Eve Presented by Tinsel Tease Presents! at Jean Runyon Little Theater Dec 31, 2026 THE OUTSIDERS Presented by Broadway Sacram",
-      "url": "https://sacramento365.com/event/a-christmas-carol-3/",
-      "source": "Sacramento365 — Arts events"
-    },
-    {
-      "title": "A Christmas Carol",
-      "date_raw": "Dec 04 - Dec 27, 2026",
-      "date_iso": "2027-12-04",
-      "snippet": "A Christmas Carol Presented by B Street Theatre at The Sofia Tsakopoulos Center for the Arts Dec 04 - Dec 27, 2026",
-      "url": "https://sacramento365.com/event/a-christmas-carol-3/",
+      "date_raw": "Dec 31, 2026",
+      "date_iso": "2026-12-31",
+      "snippet": "Trending Events Tinsel Tease New Year's Eve Presented by Tinsel Tease Presents! at Jean Runyon Little Theater Dec 31, 2026 THE OUTSIDERS Presented by Broadway Sacramento at SAFE Credit Union Performing Arts Center Dec 29, 2026 - Jan 10, 2027",
+      "url": "https://sacramento365.com/event/tinsel-tease-new-years-eve-a-burlesque-spectacular/",
       "source": "Sacramento365 — Arts events"
     },
     {
@@ -137,5 +129,5 @@
       "source": "JAYJAY Gallery — exhibitions"
     }
   ],
-  "last_run": "2026-12-27"
+  "last_run": "2026-12-28"
 }
